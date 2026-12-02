@@ -1,0 +1,23 @@
+# 依赖与构建产物
+node_modules/
+package-lock.json
+
+# 临时目录与临时文件
+.temp/
+*.tmp
+*.log
+
+# 数据备份（可能含业务数据，禁止提交）
+*.bak
+*.bak-*
+team-data.json.bak*
+
+# 生成的业务名片（含真实联系方式，生产导出请勿入库）
+团队名片_*.html
+**/团队名片_*.html
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
