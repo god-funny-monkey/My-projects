@@ -1,0 +1,16 @@
+# 真实待办与备份不入库（仓库公开）
+工作台数据/todos.json
+工作台数据/backups/
+工作台数据/*.json
+
+# 运行日志
+logs/
+*.log
+
+# 仅保留演示数据
+!工作台数据/演示工作目录/
+
+# 系统与临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
